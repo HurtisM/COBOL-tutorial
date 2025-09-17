@@ -1,0 +1,36 @@
+       IDENTIFICATION DIVISION.
+       PROGRAM-ID. EXAMPL1.
+       AUTHOR. LeXa.
+
+       ENVIRONMENT DIVISION.
+       DATA DIVISION.
+       WORKING-STORAGE SECTION.
+       01 WS-DPT-NME    PIC X(30)    VALUE SPACES.
+       01 WS-MORT-INT-RTE    PIC 9(01)v9(04)     VALUE ZEROES.
+       01 WS-EMPNO    PIC 9(06)    VALUE ZERO.
+       01 WS-SALARY PIC 9(6).
+
+       01 WS-EMP-REC.
+           05 WS-EMP-NO    PIC 9(06) VALUE 000111.
+           05 WS-EMP-NAME.
+               10 WS-EMP-FNAME  PIC X(12)  VALUE ' IVAN'.
+               10 WS-INITL  PIC XXX VALUE 'MH'.
+               10 WS-EMP-LNAME PIC X(14) VALUE ' LEXA'.
+           05 WS-EMP-DEPT PIC A(13) VALUE 'AZDEPT'.
+           05 WS-EMP-SAL  PIC S9(10)v9(02) VALUE ZEROES.    
+
+       PROCEDURE DIVISION.
+           DISPLAY 'FIGURATIVE CONSTANTS:'.
+           DISPLAY 'SPACES>'WS-DPT-NME.
+           DISPLAY 'ZEROES>'WS-MORT-INT-RTE.
+           DISPLAY 'ZERO>'WS-EMPNO.
+           DISPLAY 'HIGH 9>'WS-SALARY.
+           MOVE HIGH-VALUE TO WS-SALARY.
+           DISPLAY 'HIGH 9>'WS-SALARY.
+           DISPLAY 'EMPLOYEE:'.
+           DISPLAY WS-EMP-REC.
+           STOP RUN.    
+
+
+
+       
