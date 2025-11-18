@@ -1,0 +1,33 @@
+C:\GnuCOBOL\set_env.cmd
+------------------------------------------------------
+make executable file:
+cobc -x main.cob
+This automatically:
+
+- compiles main.cob → C → object
+- links it
+- produces main (or main.exe)
+
+-------------------------------------------------------
+cobc -c mysub.cob
+This creates:
+
+- mysub.o → can be linked later
+
+-------------------------------------------------------
+cobc -m mysub.cob
+The -m tells cobc to create a loadable module.
+
+Result:
+
+- mysub.so (Linux/macOS)
+- mysub.dll (Windows)
+
+This can be:
+
+- Called via CALL "mysub" from COBOL
+- Loaded by other languages as a shared library
+-----------------------------------------------------------
+Link object files into one final executable:
+
+cobc -x main.cob add.o multiply.o divide.o
