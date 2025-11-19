@@ -20,6 +20,4 @@
            DISPLAY "Your BMI is: " BMI, "%".
                     
            STOP RUN.
-       END PROGRAM BMICALCULATOR.
-
-       
+       END PROGRAM BMICALCULATOR.      
